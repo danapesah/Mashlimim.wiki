@@ -13,7 +13,8 @@
 שגרירים- אשר יפיצו וישתפו ברשתות מידע על העמותה.
 צוות העמותה- מקבל את המידע ויוצר קשר עם סטודנטים מתאימים.
 
-![USE CASE CHART](https://user-images.githubusercontent.com/50169541/57193476-13abdb80-6f44-11e9-9e6c-5626e1da3584.png)
+![USE CASE CHART](https://user-images.githubusercontent.com/50169541/57193524-a9e00180-6f44-11e9-9be6-c8adf76e1dd2.png)
+
 
 ![pro](https://user-images.githubusercontent.com/50169541/57192933-a9dd0300-6f3e-11e9-8ae5-96f527856b45.jpeg)
 
